@@ -1,0 +1,268 @@
+/* ---------- ОБНУЛЕНИЕ ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, 'Segoe UI', 'Roboto', sans-serif;
+  background: #fff9ef;
+  color: #2d3e2b;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* ---------- ШАПКА (HEADER) ---------- */
+.header {
+  padding: 28px 0;
+  background: white;
+  border-bottom: 1px solid #ffe1b3;
+}
+
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #e67e22;
+}
+
+.nav__list {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.nav__link {
+  text-decoration: none;
+  font-weight: 600;
+  color: #2c3e2f;
+  transition: color 0.2s;
+}
+
+.nav__link:hover {
+  color: #e67e22;
+}
+
+.search-btn {
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+/* ---------- ОСНОВНОЙ БЛОК (HERO) ---------- */
+.hero__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 60px 0;
+  flex-wrap: wrap;
+}
+
+.hero__content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero__title {
+  font-size: 3.8rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #2d3e2b;
+  margin-bottom: 24px;
+}
+
+.hero__title-orange {
+  background: linear-gradient(135deg, #e67e22, #f39c12);
+  display: inline-block;
+  padding: 0 12px;
+  border-radius: 40px;
+  color: white;
+}
+
+.hero__description {
+  font-size: 1.1rem;
+  color: #5a6e5a;
+  margin-bottom: 32px;
+  max-width: 520px;
+}
+
+/* ---------- РЕЙТИНГ ---------- */
+.rating {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: #fff2e3;
+  padding: 12px 24px;
+  border-radius: 60px;
+  width: fit-content;
+  margin-bottom: 30px;
+}
+
+.rating__stars {
+  font-size: 1.4rem;
+  letter-spacing: 4px;
+}
+
+.rating__text {
+  font-weight: 600;
+  color: #b45f1b;
+}
+
+.rating__count {
+  font-weight: normal;
+  color: #7f8c8d;
+  margin-left: 6px;
+}
+
+/* ---------- КНОПКИ ---------- */
+.hero__buttons {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 14px 32px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+  border: none;
+}
+
+.btn--orange {
+  background: #e67e22;
+  color: white;
+  box-shadow: 0 6px 14px rgba(230,126,34,0.3);
+}
+
+.btn--orange:hover {
+  background: #cf711f;
+}
+
+.btn--outline {
+  background: transparent;
+  border: 2px solid #e67e22;
+  color: #e67e22;
+}
+
+.btn--outline:hover {
+  background: #e67e22;
+  color: white;
+}
+
+/* ---------- ПРАВЫЙ БЛОК С КАРТИНКОЙ ---------- */
+.hero__card {
+  flex: 0.9;
+  background: #fff3e6;
+  border-radius: 100px 50px 100px 50px;
+  padding: 30px 20px 20px 20px;
+  position: relative;
+  min-width: 280px;
+  box-shadow: 0 20px 30px -8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.hero__image-wrapper {
+  margin-top: 0;
+}
+
+.hero__image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 40px;
+}
+
+/* ---------- АДАПТИВНОСТЬ (2 БРЕЙКПОИНТА) ---------- */
+
+/* Планшеты (1100px) */
+@media (max-width: 1100px) {
+  .hero__container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero__description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero__buttons {
+    justify-content: center;
+  }
+
+  .rating {
+    justify-content: center;
+  }
+
+  .hero__card {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}
+
+/* Мобильные телефоны (650px) */
+@media (max-width: 650px) {
+  .header__container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav__list {
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero__title {
+    font-size: 2.5rem;
+  }
+
+  .hero__buttons .btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .rating {
+    gap: 8px;
+    padding: 8px 16px;
+  }
+
+  .rating__stars {
+    font-size: 1.1rem;
+  }
+
+  .rating__text {
+    font-size: 0.85rem;
+  }
+
+  .rating__count {
+    font-size: 0.8rem;
+  }
+}
